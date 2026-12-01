@@ -1,7 +1,7 @@
 {
   "source": "Vitra-Lumenhart/Webspace",
-  "revision": "GRG-R0008",
-  "sourceCommit": "926bf7f3f285ee4bf4595684e153cd02cd0a0948",
-  "purpose": "Isolated playable Gringotts draft preview; twin doors and classic bank preserved",
-  "limits": "Optional fortress CAD assets not copied. Gilded Penumbra shader, browser and GPU not validated."
+  "revision": "GRG-R0009",
+  "sourceCommit": "5a3225be50d36678e4a3c2781641f37b4cded46b",
+  "purpose": "Isolated playable draft preview, both banks preserved",
+  "limits": "Hester folio model and syntax tested, browser interaction untested. No actual account or cross-world state."
 }

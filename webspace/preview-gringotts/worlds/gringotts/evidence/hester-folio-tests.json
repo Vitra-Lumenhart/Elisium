@@ -1,0 +1,41 @@
+{
+  "revision": "GRG-R0009",
+  "checks": [
+    "no initial agreement",
+    "unknown event inert",
+    "out of context mode inert",
+    "guest sample conservation",
+    "guest cannot move bank reserve",
+    "banked conservation 0",
+    "banked conservation 10",
+    "banked conservation 40",
+    "banked conservation 100",
+    "invalid transfer inert",
+    "sealed object distinct from chips",
+    "unsigned no use",
+    "three ticks",
+    "single use",
+    "expiry boundary",
+    "revoked unusable",
+    "route selection not actual travel",
+    "unknown destination inert",
+    "unknown room inert",
+    "all seven destinations",
+    "no persistence",
+    "integration GRG-R0008",
+    "integration </style><script type=\"importmap\">",
+    "integration function instrument(path){$(\"actorPanel\").hidden=true;",
+    "integration p.hidden=false;p.replaceChildren(E(\"h2\",a[0])",
+    "integration $(\"frame\").removeAttribute(\"src\");render()});function e",
+    "folio and controller parse"
+  ],
+  "scope": "Model and static syntax/integration; no browser testing",
+  "baseline": {
+    "source": "user screenshot",
+    "fps": 33,
+    "draws": 258,
+    "triangles": 139000,
+    "cast": 8,
+    "assetFailures": 0
+  }
+}
