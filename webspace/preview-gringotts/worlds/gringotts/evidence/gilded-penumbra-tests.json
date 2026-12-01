@@ -1,0 +1,27 @@
+{
+  "revision": "GRG-R0008",
+  "checks": [
+    "depth module import",
+    "tone mapping and cached PCF shadows",
+    "ten architectural material assignments",
+    "column shadows",
+    "ring shadows",
+    "physical relief and restored old asset forms",
+    "localized shadow and fill system",
+    "room light switching and timing",
+    "runtime visual telemetry",
+    "revision label",
+    "visual comparison toggle",
+    "metrics display",
+    "comparison button wiring",
+    "controller syntax",
+    "scene syntax",
+    "material module syntax"
+  ],
+  "scope": "Static source and JavaScript syntax only; no WebGL shader link or visual benchmark.",
+  "materials": 6,
+  "chandeliers": 4,
+  "cagedDesks": 4,
+  "shadowMap": 1024,
+  "predecessor": "eadf4b33e011d92fb036b9866a30c73e890c6ef3"
+}

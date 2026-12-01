@@ -1,7 +1,7 @@
 {
   "source": "Vitra-Lumenhart/Webspace",
-  "revision": "GRG-R0007",
-  "sourceCommit": "eadf4b33e011d92fb036b9866a30c73e890c6ef3",
-  "purpose": "Isolated playable draft preview, not canonical public atlas replacement",
-  "limits": "Optional fortress CAD assets not copied; procedural fallback. Browser and GPU not tested."
+  "revision": "GRG-R0008",
+  "sourceCommit": "926bf7f3f285ee4bf4595684e153cd02cd0a0948",
+  "purpose": "Isolated playable Gringotts draft preview; twin doors and classic bank preserved",
+  "limits": "Optional fortress CAD assets not copied. Gilded Penumbra shader, browser and GPU not validated."
 }
