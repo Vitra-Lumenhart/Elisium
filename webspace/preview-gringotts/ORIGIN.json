@@ -1,0 +1,7 @@
+{
+  "source": "Vitra-Lumenhart/Webspace",
+  "revision": "GRG-R0007",
+  "sourceCommit": "eadf4b33e011d92fb036b9866a30c73e890c6ef3",
+  "purpose": "Isolated playable draft preview, not canonical public atlas replacement",
+  "limits": "Optional fortress CAD assets not copied; procedural fallback. Browser and GPU not tested."
+}
