@@ -1,0 +1,26 @@
+Webspace 3f9a9aedb0a1ac2ba981706cac7dc0fb40546569
+assets/r008-models.json
+characters/AvianSwordsman.glb
+characters/BlackKnight.glb
+characters/Cleric.glb
+characters/Knight.glb
+characters/Lorekeeper.glb
+characters/Paladin.glb
+characters/Rogue.glb
+characters/Rogue_Hooded.glb
+characters/Tiefling.glb
+choir-canon.json
+choir-embodiments.js
+choir.mjs
+dynamics-lab.mjs
+food-hoist-view.js
+food-hoist.mjs
+index.html
+kilmainham-materials.js
+level.js
+light-field-bake.mjs
+light-fields.js
+reading.html
+rounds.js
+spatial-contract.mjs
+weathering.js
